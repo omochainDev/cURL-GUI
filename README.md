@@ -28,5 +28,3 @@ pacman -S python3-tkinter
 
 ### Passo 3
 Rode ele usando: (python3 main.py) ou faça um atalho pra ele na área de trabalho <br>
-
-## Screenshot
